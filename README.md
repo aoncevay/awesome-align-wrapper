@@ -11,6 +11,22 @@ tags:
 license: bsd-3-clause
 ---
 
+## Mirror note: rebuild the weights first
+
+This is a mirror of https://huggingface.co/aneuraz/awesome-align-with-co. GitHub does not accept files over 100 MB, so these weights are stored as pieces, in folders named after the original file. No Git LFS is needed.
+
+- `pytorch_model.bin` (1,086,292,375 bytes when joined)
+
+After cloning, run:
+
+```bash
+sh rebuild.sh
+```
+
+It joins the pieces, checks them against `SHA256SUMS`, and puts each file where the model expects it. The rest of this file is the original model card.
+
+---
+
 # AWESOME: Aligning Word Embedding Spaces of Multilingual Encoders
 
 This model comes from the following GitHub repository: [https://github.com/neulab/awesome-align](https://github.com/neulab/awesome-align)
